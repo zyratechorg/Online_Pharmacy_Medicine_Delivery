@@ -167,6 +167,8 @@ a {
   transition: var(--transition);
   gap: 8px;
   white-space: nowrap;
+  height: 52px;
+  box-sizing: border-box;
 }
 
 .btn-primary {
@@ -1242,7 +1244,7 @@ a {
   width: calc(100% + 36px);
   height: 170px;
   border-radius: var(--radius);
-  object-fit: contain;
+  object-fit: cover;
   background-color: var(--bg-secondary);
   display: block;
   margin: -18px -18px 18px;
