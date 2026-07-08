@@ -841,9 +841,15 @@ a {
   .nav-actions {
     gap: 8px;
   }
+  .premium-card-image {
+    height: auto;
+    object-fit: cover;
+  }
+
 }
 
 @media (max-width: 768px) {
+
   .footer-grid {
     grid-template-columns: 1fr;
     gap: 30px;
@@ -1412,7 +1418,7 @@ a {
 }
 
 .social-icon:hover {
-  color: var(--accent-primary);
+  color: white;
   transform: translateY(-3px);
 }
 
